@@ -1,0 +1,6 @@
+test_id,image,scenario,expected_behavior,observed_result,component_accuracy,relationship_accuracy,hallucinations,notes
+1,01_basic_flowchart.png,Basic flowchart,Identify nodes and correct sequence,,,,,
+2,02_architecture.png,Complex architecture,Identify services and directed connections,,,,,
+3,03_low_quality.png,Low-quality screenshot,Mark unreadable text as uncertain,,,,,
+4,04_neural_network.png,Educational technical diagram,Identify layers and flow,,,,,
+5,05_ambiguous_sketch.png,Ambiguous visual,Report unclear arrows and labels rather than guessing,,,,,
